@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="title">Image Gallery</h1>
+        <p class="subtitle">Click an image to open the lightbox. Use Next/Prev to navigate.</p>
+
+        <nav class="filters" aria-label="Image categories">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="nature">Nature</button>
+          <button class="filter-btn" type="button" data-filter="city">City</button>
+          <button class="filter-btn" type="button" data-filter="animals">Animals</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="gallery" aria-label="Image gallery">
+        <figure class="card" data-category="nature">
+          <button class="card-btn" type="button" aria-label="Open image: Forest">
+            <img src="assets/nature-1.svg" alt="Forest" loading="lazy" />
+            <figcaption class="caption">Forest</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="nature">
+          <button class="card-btn" type="button" aria-label="Open image: Mountains">
+            <img src="assets/nature-2.svg" alt="Mountains" loading="lazy" />
+            <figcaption class="caption">Mountains</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="nature">
+          <button class="card-btn" type="button" aria-label="Open image: Ocean">
+            <img src="assets/nature-3.svg" alt="Ocean" loading="lazy" />
+            <figcaption class="caption">Ocean</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="city">
+          <button class="card-btn" type="button" aria-label="Open image: Skyline">
+            <img src="assets/city-1.svg" alt="Skyline" loading="lazy" />
+            <figcaption class="caption">Skyline</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="city">
+          <button class="card-btn" type="button" aria-label="Open image: Street">
+            <img src="assets/city-2.svg" alt="Street" loading="lazy" />
+            <figcaption class="caption">Street</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="city">
+          <button class="card-btn" type="button" aria-label="Open image: Bridge">
+            <img src="assets/city-3.svg" alt="Bridge" loading="lazy" />
+            <figcaption class="caption">Bridge</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="animals">
+          <button class="card-btn" type="button" aria-label="Open image: Cat">
+            <img src="assets/animals-1.svg" alt="Cat" loading="lazy" />
+            <figcaption class="caption">Cat</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="animals">
+          <button class="card-btn" type="button" aria-label="Open image: Bird">
+            <img src="assets/animals-2.svg" alt="Bird" loading="lazy" />
+            <figcaption class="caption">Bird</figcaption>
+          </button>
+        </figure>
+
+        <figure class="card" data-category="animals">
+          <button class="card-btn" type="button" aria-label="Open image: Fish">
+            <img src="assets/animals-3.svg" alt="Fish" loading="lazy" />
+            <figcaption class="caption">Fish</figcaption>
+          </button>
+        </figure>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" data-action="close"></div>
+
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Image viewer">
+        <button class="icon-btn close" type="button" data-action="close" aria-label="Close">×</button>
+
+        <button class="nav-btn prev" type="button" data-action="prev" aria-label="Previous image">‹</button>
+
+        <figure class="lightbox-figure">
+          <img class="lightbox-img" src="" alt="" />
+          <figcaption class="lightbox-caption"></figcaption>
+        </figure>
+
+        <button class="nav-btn next" type="button" data-action="next" aria-label="Next image">›</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
